@@ -6,7 +6,7 @@
 
 ## Running the System
 
-1. Install the required packages listed in <todo>. 
+1. Install the required packages listed in [requirements.txt](https://github.com/jschluger/CRAFT-frontend/blob/master/requirements.txt). 
 2. Start the server by running `$ python run.py` on the command line from the root directory of the project.
 
 ## Configuring the System
