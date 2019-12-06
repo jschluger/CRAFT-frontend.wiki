@@ -32,5 +32,5 @@ See other possible configurations for the flask application in [the official fla
 When the root page of this server is requested, this server...
 1. Makes requests to the CRAFT-backend server.
 2. Formats the data received from CRAFT-backend.
-3. Renders a jinja2 template with this formatted data; see [the official documentation for jinja](https://jinja.palletsprojects.com/en/2.10.x/) for more information.
+3. Renders a jinja2 template with this formatted data; see [the official jinja documentation](https://jinja.palletsprojects.com/en/2.10.x/) for more information.
 4. Responds to the request with the appropriate html response.
